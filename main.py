@@ -8,7 +8,7 @@ same bytes on every run, no randomness, no clock, no network.
 import os
 
 SENTENCE = (
-    "You have survived every single one of your worst days so far, "
+    "You have outlasted every single one of your worst days so far, "
     "which makes today just another one you are already winning, "
     "quietly and wonderfully."
 )
